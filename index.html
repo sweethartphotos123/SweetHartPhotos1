@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweet Hart Photos</title>
+<meta name="description" content="Sweet Hart Photos: Catholic portrait, couples, engagement and sacrament photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- All the words and photos on this page come from the files in the "content" folder.
+     Edit them with Pages CMS (app.pagescms.org), not here. -->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="sprig" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M60 4v74M48 20h24"/><path d="M54 78C50 60 42 48 30 40M44 62c-6 0-11-3-14-8 6-1 11 2 14 8zM39 52c-5-2-8-7-8-12 5 1 8 6 8 12zM34 44c-5-1-9-5-10-10 5 0 9 4 10 10z"/><path d="M66 78c4-18 12-30 24-38M76 62c6 0 11-3 14-8-6-1-11 2-14 8zM81 52c5-2 8-7 8-12-5 1-8 6-8 12zM86 44c5-1 9-5 10-10-5 0-9 4-10 10z"/></symbol>
+</svg>
+
+<div class="top lab"><span data-t="home.announcement"></span> <a href="#contact">Inquire now</a></div>
+
+<nav aria-label="Main">
+ <ul><li><a class="lab" href="#about">About</a></li><li><a class="lab" href="#packages">Sessions</a></li><li><a class="lab" href="#work">Portfolio</a></li></ul>
+ <a class="logo" href="#top">Sweet Hart Photos</a>
+ <ul><li><a class="lab" href="reviews.html">Reviews</a></li><li><a class="lab" href="#contact">Contact</a></li><li><a class="lab" data-ig href="#" target="_blank" rel="noopener">Instagram</a></li></ul>
+</nav>
+
+<header class="hero" id="top">
+ <img data-img="home.hero_image" alt="">
+ <div class="in">
+  <h1 data-t="home.hero_tagline"></h1>
+  <a class="btn out" href="#contact">Inquire now</a>
+ </div>
+</header>
+
+<section class="intro">
+ <div class="lab" data-t="home.intro_label"></div>
+ <svg class="orn" viewBox="0 0 120 80" aria-hidden="true"><use href="#sprig"/></svg>
+ <p data-t="home.intro_text"></p>
+</section>
+
+<main>
+<section class="band paper about" id="about">
+ <div class="wrap">
+  <div>
+   <div class="txt">
+    <div class="vert lab">Meet the photographer</div>
+    <div><h2 data-h="home.about_heading"></h2><div data-p="home.about_text"></div></div>
+   </div>
+   <svg class="sprig" viewBox="0 0 120 80" aria-hidden="true"><use href="#sprig"/></svg>
+  </div>
+  <div class="collage">
+   <img class="a" data-img="home.about_small_photo" alt="">
+   <img class="b" data-img="home.about_photo" alt="The photographer behind Sweet Hart Photos">
+   <span class="script" data-t="home.about_caption"></span>
+  </div>
+ </div>
+</section>
+
+<section class="band svc">
+ <div class="wrap">
+  <div id="tileBig"></div>
+  <div class="right">
+   <h2>Our <em>sessions</em></h2>
+   <div class="pair" id="tiles"></div>
+   <a class="btn" href="#packages">See packages</a>
+  </div>
+ </div>
+</section>
+
+<section class="mission">
+ <img data-img="home.verse_background" alt="">
+ <div class="in">
+  <svg class="orn" viewBox="0 0 120 80" aria-hidden="true"><use href="#sprig"/></svg>
+  <p class="big" id="verse"></p>
+  <div class="lab" style="margin-top:16px" data-t="home.verse_reference"></div>
+ </div>
+</section>
+
+<section class="band paper reviews rv-one" id="reviews">
+ <div class="wrap">
+  <div class="lab">Kind words</div>
+  <h2>Five-star <em>reviews</em></h2>
+  <div id="rvOne" style="margin-top:36px"></div>
+  <a class="btn out" href="reviews.html">Read more reviews</a>
+ </div>
+</section>
+
+<section class="band center" id="packages">
+ <div class="wrap">
+  <div class="lab">Investment</div>
+  <h2>Session <em>packages</em></h2>
+  <p data-t="packages.intro"></p>
+  <div class="pk" id="pk"></div>
+ </div>
+</section>
+
+<section class="band paper center" id="work">
+ <div class="wrap">
+  <div class="lab">Portfolio</div>
+  <h2>Recent <em>sessions</em></h2>
+  <div class="filters" role="group" aria-label="Filter photos">
+   <button type="button" data-f="all" aria-pressed="true">All</button>
+   <button type="button" data-f="couples" aria-pressed="false">Couples</button>
+   <button type="button" data-f="portraits" aria-pressed="false">Portraits</button>
+   <button type="button" data-f="details" aria-pressed="false">Details</button>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="band hello" id="contact">
+ <div class="wrap">
+  <figure><img data-img="contact.photo" alt=""></figure>
+  <div class="txt">
+   <h2 data-h="contact.heading"></h2>
+   <p data-t="contact.text"></p>
+   <div class="contact-lines">
+    Email <a data-mail href="#"></a><br>
+    Instagram <a data-ig data-ig-text href="#" target="_blank" rel="noopener"></a>
+   </div>
+   <form id="form" novalidate>
+    <label>Your name<input name="name" id="f-name" autocomplete="name" required></label>
+    <label>Email<input name="email" id="f-email" type="email" autocomplete="email" required></label>
+    <label>Session type<select name="session" id="f-session"></select></label>
+    <label>Preferred date<input name="date" id="f-date" type="date"></label>
+    <label class="full">Tell me about it<textarea name="message" id="f-msg" placeholder="Who's in the photos, the occasion (engagement, baptism, First Communion…), places you love…" required></textarea></label>
+    <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="full"><button class="btn" type="submit" id="send">Send inquiry</button></div>
+    <p class="status" id="status" role="status"></p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <span class="script">Sweet Hart Photos</span>
+ <a data-ig data-ig-text href="#" target="_blank" rel="noopener"></a> &nbsp;·&nbsp; <a href="#contact">Book a session</a>
+ <div class="amdg" data-t="contact.footer_line"></div><div style="margin-top:10px;font-size:13px">© <span id="yr"></span> Sweet Hart Photos</div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+ <button class="x" type="button" aria-label="Close">×</button>
+ <button class="pv" type="button" aria-label="Previous photo">‹</button>
+ <img id="lbimg" alt="">
+ <button class="nx" type="button" aria-label="Next photo">›</button>
+</div>
+
+<script src="site.js"></script>
+<script>
+{
+loadSite(['home','packages','gallery','reviews','contact']).then(C=>{
+ const esc=SITE.esc,img=SITE.img;
+ document.getElementById('verse').textContent='“'+(C.home.verse_text||'')+'”';
+ // session tiles: first is the big one
+ const t=C.home.session_tiles||[];
+ const tile=x=>`<a class="tile" href="#packages"><img src="${img(x.image)}" alt=""><span class="lab">${esc(x.label)}</span></a>`;
+ document.getElementById('tileBig').innerHTML=t[0]?tile(t[0]).replace('class="tile"','class="tile big"'):'';
+ document.getElementById('tiles').innerHTML=t.slice(1).map(tile).join('');
+ // one review
+ const rv=C.reviews.reviews||[];
+ document.getElementById('rvOne').innerHTML=rv.length?SITE.review(rv[0]):'';
+ // packages
+ const pk=C.packages.packages||[];
+ document.getElementById('pk').innerHTML=pk.map(p=>`<article><h3>${esc(p.name)}</h3><p class="price">${esc(p.price)}</p><ul>${(p.details||[]).map(d=>`<li>${esc(d)}</li>`).join('')}</ul><a class="btn" href="#contact" data-s="${esc(p.name)}">Book this</a></article>`).join('');
+ const sel=document.getElementById('f-session');
+ sel.innerHTML=pk.map(p=>`<option>${esc(p.name)}</option>`).join('')+'<option>Something else</option>';
+ document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.s}));
+ // gallery
+ const photos=C.gallery.photos||[];
+ const grid=document.getElementById('grid'),lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+ let shown=photos,cur=0;
+ const render=f=>{shown=f==='all'?photos:photos.filter(p=>p.category===f);grid.innerHTML=shown.map((p,i)=>`<button type="button" data-i="${i}" aria-label="Open photo: ${esc(p.description)}"><img src="${img(p.image)}" alt="${esc(p.description)}" loading="lazy"></button>`).join('')};
+ render('all');
+ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
+ const show=i=>{cur=(i+shown.length)%shown.length;const p=shown[cur];lbimg.src=img(p.image);lbimg.alt=p.description||''};
+ grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);lb.classList.add('on');lb.querySelector('.x').focus()});
+ const close=()=>lb.classList.remove('on');
+ lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>show(cur-1);lb.querySelector('.nx').onclick=()=>show(cur+1);
+ lb.addEventListener('click',e=>{if(e.target===lb)close()});
+ document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+ // form
+ const EMAIL=C.contact.email;
+ const form=document.getElementById('form'),st=document.getElementById('status'),send=document.getElementById('send');
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=Object.fromEntries(new FormData(form));
+  if(!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.message.trim()){st.className='status err';st.textContent='Please add your name, a valid email and a short message.';return}
+  if(d._honey)return;
+  send.disabled=true;send.textContent='Sending…';st.className='status';st.textContent='';
+  try{
+   const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,_subject:'New session inquiry from '+d.name,_template:'table'})});
+   if(!r.ok)throw 0;
+   form.reset();st.className='status ok';st.textContent='Inquiry sent. I\'ll be in touch within two days!';
+  }catch(_){st.className='status err';st.textContent='Your inquiry couldn\'t be sent from here. Please email '+EMAIL+' directly.'}
+  send.disabled=false;send.textContent='Send inquiry';
+ });
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviews | Sweet Hart Photos</title>
+<meta name="description" content="Sweet Hart Photos: Catholic portrait, couples, engagement and sacrament photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></symbol>
+ <symbol id="sprig" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M60 4v74M48 20h24"/><path d="M54 78C50 60 42 48 30 40M44 62c-6 0-11-3-14-8 6-1 11 2 14 8zM39 52c-5-2-8-7-8-12 5 1 8 6 8 12zM34 44c-5-1-9-5-10-10 5 0 9 4 10 10z"/><path d="M66 78c4-18 12-30 24-38M76 62c6 0 11-3 14-8-6-1-11 2-14 8zM81 52c5-2 8-7 8-12-5 1-8 6-8 12zM86 44c5-1 9-5 10-10-5 0-9 4-10 10z"/></symbol>
+</svg>
+<div class="top lab"><span data-t="home.announcement"></span> <a href="index.html#contact">Inquire now</a></div>
+
+<nav aria-label="Main">
+ <ul><li><a class="lab" href="index.html#about">About</a></li><li><a class="lab" href="index.html#packages">Sessions</a></li><li><a class="lab" href="index.html#work">Portfolio</a></li></ul>
+ <a class="logo" href="index.html">Sweet Hart Photos</a>
+ <ul><li><a class="lab" href="reviews.html">Reviews</a></li><li><a class="lab" href="index.html#contact">Contact</a></li><li><a class="lab" data-ig href="#" target="_blank" rel="noopener">Instagram</a></li></ul>
+</nav>
+<main>
+<section class="page-head">
+ <div class="lab">Kind words</div>
+ <h1 style="font-size:clamp(36px,5vw,56px)">Client <em>reviews</em></h1>
+ <p>A few words from the couples and families I've been blessed to photograph.</p>
+</section>
+<section class="band" style="padding-top:20px">
+ <div class="wrap"><div class="rv-all" id="rvAll"></div></div>
+</section>
+<section class="band paper center">
+ <h2>Ready for <em>your</em> session?</h2>
+ <p>I'd love to hear what you have in mind.</p>
+ <a class="btn" href="index.html#contact" style="margin-top:24px">Book a session</a>
+</section>
+</main>
+<footer>
+ <span class="script">Sweet Hart Photos</span>
+ <a data-ig data-ig-text href="#" target="_blank" rel="noopener"></a> &nbsp;·&nbsp; <a href="index.html#contact">Book a session</a>
+ <div class="amdg" data-t="contact.footer_line"></div><div style="margin-top:10px;font-size:13px">© <span id="yr"></span> Sweet Hart Photos</div>
+</footer>
+<script src="site.js"></script>
+<script>
+loadSite(['home','reviews','contact']).then(C=>{
+ document.getElementById('rvAll').innerHTML=(C.reviews.reviews||[]).map(SITE.review).join('');
+});
+</script>
+</body>
+</html>
